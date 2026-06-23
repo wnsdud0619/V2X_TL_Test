@@ -1,0 +1,61 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 305 CVIB_TRAFFIC_SIGNAL: 8 Vector__XXX
+ SG_ CVIB_STR_SET : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CVIB_STR_STATE : 1|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ CVIB_STR_TIMING : 4|12@1+ (0.1,0) [0|4095] "" Vector__XXX
+ SG_ CVIB_LEFT_SET : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CVIB_LEFT_STATE : 17|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ CVIB_LEFT_TIMING : 20|12@1+ (0.1,0) [0|4095] "" Vector__XXX
+ SG_ CVIB_TRAFFIC_TMP : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CVIB_TRAFFIC_SEQ : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ CVIB_RIGHT_SET : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CVIB_RIGHT_STATE : 33|3@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CVIB_RIGHT_TIMING : 36|12@1+ (0.1,0) [0|4095] "" Vector__XXX
+
+
+
+BA_DEF_  "MultiplexExtEnabled" ENUM  "No","Yes";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "MultiplexExtEnabled" "No";
+BA_DEF_DEF_  "BusType" "CAN";
+VAL_ 305 CVIB_STR_SET 0 "Not Set" 1 "Set" ;
+VAL_ 305 CVIB_STR_STATE 0 "Off" 1 "Red" 2 "Yellow" 3 "Green" 4 "Flashing Red" 5 "Flashing Yellow" 6 "Flashing Green" 7 "Unknown" ;
+VAL_ 305 CVIB_STR_TIMING 4095 "Unknown" ;
+
